@@ -1,0 +1,48 @@
+# Get projects by owner EUID
+## `/projects/owner/abc1234` GET
+Gets all projects owned by the specified EUID person. 
+### Request
+```
+none
+```
+### Returns
+Returns 400 if no such user or if user owns no projects.
+200 on success with the following structure:
+```
+[
+    {ProjectObject},
+    {ProjectObject}
+]
+```
+
+# Add tags to a project
+## `/projects/addtags` POST
+_Auth headers required_
+Appends tags to an existing project. 
+### Request body
+```
+{
+    "projectID": "5edd6a30aad3ba895ca557d1",
+    "tags": ["another", "onemore"]
+}
+```
+### Returns
+Returns 400 if project or user not found, 500 if server error, and 200 if successful
+
+# Edit an existing project
+## `/projects/edit` POST
+_Auth headers required_
+Replaces specified fields in the existing project. All fields specified will **overwrite** the existing data in the document (this means existing tags will be deleted if new tags are specified here). All fields omitted from the request body will remain unchanged in the database
+### Request body
+```
+{
+    "projectID": "5edd6a30aad3ba895ca557d1",
+    "changes": {
+        "field":"value",
+        "field":"value",
+        ...
+    }
+}
+```
+### Returns
+Returns 400 if project or user not found, 500 if server error, and 200 if successful
