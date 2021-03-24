@@ -1,0 +1,3 @@
+UNT's system maintains several databases which are all interconnected and can be accessed through LDAP. The Research and Project Portal is currently only for UNT faculty and students; therefore, it utilizes LDAP to authenticate any user trying to access the system. 
+
+When a user inputs their EUID and password at login, LDAP will validate the user's credentials and upon success - the user will be granted access. As of now, you must be connected to UNT's network either directly on-campus or through a secure VPN. This is a temporary measure, with future enhancements we aim to have public access to the website. 
