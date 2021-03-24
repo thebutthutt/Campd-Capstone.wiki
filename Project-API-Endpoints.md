@@ -46,3 +46,17 @@ Replaces specified fields in the existing project. All fields specified will **o
 ```
 ### Returns
 Returns 400 if project or user not found, 500 if server error, and 200 if successful
+
+# Change the status to multiple projects 
+## `/projects/updateStatus` POST
+_Auth headers required_
+Changes the status of existing projects. 
+### Request body
+```
+{
+    "projectIDs": ["5edd6a30aad3ba895ca557d1", "4sa8s2aas0984as20ads902ed"],
+    "tags": ["another", "onemore"]
+}
+```
+### Returns
+Returns 400 if project or user not found, 500 if server error, and 200 if successful
