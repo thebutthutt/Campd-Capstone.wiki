@@ -59,6 +59,7 @@ Changes the status of existing projects.
        "isNew": "false",
        "isActive": "true",
        "isRecruiting": "true"
+       ...
     }
 }
 ```
