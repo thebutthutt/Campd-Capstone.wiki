@@ -55,7 +55,7 @@ Changes the status of existing projects.
 ```
 {
     "projectIDs": ["5edd6a30aad3ba895ca557d1", "4sa8s2aas0984as20ads902ed"],
-    "tags": ["another", "onemore"]
+    "status": "active"
 }
 ```
 ### Returns
