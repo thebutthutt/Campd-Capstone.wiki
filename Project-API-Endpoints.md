@@ -56,9 +56,9 @@ Changes the status of existing projects.
 {
     "projectID": ["5edd6a30aad3ba895ca557d1", "4sa8s2aas0984as20ads902ed"],
     "status": {
-                  "isNew": "false",
-                  "isActive": "true",
-                  "isRecruiting": "true"
+       "isNew": "false",
+       "isActive": "true",
+       "isRecruiting": "true"
     }
 }
 ```
