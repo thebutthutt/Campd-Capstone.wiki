@@ -22,21 +22,34 @@ Appends tags to an existing project.
 ### Request body
 ```
 {
-    "projectID": "5edd6a30aad3ba895ca557d1",
+    "projectID": "5edd6a30aad3ba895ca557d1" OR ["5edd6a30aad3ba895ca557d1", ...]
     "tags": ["another", "onemore"]
 }
 ```
+
+# Remove tags from a project
+## `/projects/addtags` POST
+_Auth headers required_
+Removes tags from an existing project if they exist. 
+### Request body
+```
+{
+    "projectID": "5edd6a30aad3ba895ca557d1" OR ["5edd6a30aad3ba895ca557d1", ...]
+    "tags": ["another", "onemore"]
+}
+```
+
 ### Returns
 Returns 400 if project or user not found, 500 if server error, and 200 if successful
 
 # Edit an existing project
 ## `/projects/edit` POST
 _Auth headers required_
-Replaces specified fields in the existing project. All fields specified will **overwrite** the existing data in the document (this means existing tags will be deleted if new tags are specified here). All fields omitted from the request body will remain unchanged in the database
+Replaces specified fields in the existing project(s). All fields specified will **overwrite** the existing data in the document (this means existing tags will be deleted if new tags are specified here). All fields omitted from the request body will remain unchanged in the database
 ### Request body
 ```
 {
-    "projectID": "5edd6a30aad3ba895ca557d1",
+    "projectID": "5edd6a30aad3ba895ca557d1" OR ["5edd6a30aad3ba895ca557d1", ...]
     "changes": {
         "field":"value",
         "field":"value",
@@ -54,7 +67,7 @@ Changes the status of existing projects.
 ### Request body
 ```
 {
-    "projectID": ["5edd6a30aad3ba895ca557d1", "4sa8s2aas0984as20ads902ed"],
+    "projectID": "5edd6a30aad3ba895ca557d1" OR ["5edd6a30aad3ba895ca557d1", ...]
     "status": {
        "isNew": "false",
        "isActive": "true",
