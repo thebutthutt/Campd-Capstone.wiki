@@ -15,15 +15,21 @@ Returns 400 if no such user or if user owns no projects.
 ]
 ```
 
-# Add tags to a project
-## `/projects/addtags` POST
+# batch edit multiple projects
+## `/projects/batchEdit` POST
 _Auth headers required_
 Appends tags to an existing project. 
 ### Request body
 ```
 {
     "projectID": "5edd6a30aad3ba895ca557d1" OR ["5edd6a30aad3ba895ca557d1", ...]
-    "tags": ["another", "onemore"]
+    "newTags": ["another", "onemore"],
+    "removeTags": ["lol"],
+    "newStatus": {
+        "isRecruiting": true,
+        "isActive": false,
+        ...
+    }
 }
 ```
 
