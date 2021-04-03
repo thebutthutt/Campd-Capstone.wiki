@@ -18,7 +18,7 @@ Returns 400 if no such user or if user owns no projects.
 # batch edit multiple projects
 ## `/projects/batchEdit` POST
 _Auth headers required_
-Appends tags to an existing project. 
+Allows for batch editing on one or more projects. 
 ### Request body
 ```
 {
