@@ -15,6 +15,25 @@ Returns 400 if no such user or if user owns no projects.
 ]
 ```
 
+# Checks if project owner matches the user who makes a request 
+## `/projects/isOwner` POST
+Gets all projects owned by the specified EUID person. 
+### Request
+```
+{
+    "projectID": "5edd6a30aad3ba895ca557d1"
+}
+```
+### Returns
+Returns 400 if no such project.
+200 if project exists and boolean that indicates:
+```
+[
+    true or false // depending if request.user == project owner
+]
+```
+
+
 # batch edit multiple projects
 ## `/projects/batchEdit` POST
 _Auth headers required_
