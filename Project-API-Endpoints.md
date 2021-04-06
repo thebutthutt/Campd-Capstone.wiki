@@ -29,7 +29,7 @@ Returns 400 if no such project.
 200 if project exists and boolean that indicates:
 ```
 [
-    true or false // depending if request.user == project owner
+    true OR false // depending if request.user == project owner
 ]
 ```
 
