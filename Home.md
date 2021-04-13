@@ -10,12 +10,15 @@ The current live server is hosted at <http://10.144.192.198/>
 This information is current as of the end of the Spring 2021 semester. All contacts are those used by the _Organ Harvesters_ Spring 2021 capstone team. Information may have changed.
 
 **Project Sponsor:**
+
 Dr. Mark Albert - <mark.albert@unt.edu>
 
 **Research Assistant:**
+
 Lakshmi Vandana Nunna - <lakshmivandananunna@my.unt.edu>
 
 **Server Management:**
+
 Alejo Ponce (System Administrator) - <alejo.ponce@unt.edu>
 
 Jim Byford (Senior IT Support Manager) - <jim.byford@unt.edu>
