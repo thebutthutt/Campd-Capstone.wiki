@@ -61,6 +61,7 @@ Please note that user login is handled through UNT's LDAP/Active Directory. To l
 2. Run `node server.js` to start the API server
 
 Optionally, run `nodemon server.js` to continuously restart backend on file changes
+
 _This requires you to install nodemon globally_
 
 ### Run Frontend Only
