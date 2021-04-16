@@ -22,7 +22,7 @@ Campd-Capstone
 │       │   └── ViewProjectPage
 │       ├── reducers                         
 │       └── utils                            Utility Functions
-├── config                                   [Project Configurations](https://github.com/banana-pudding/Campd-Capstone/wiki/Project-File-Structure#project-configurations)
+├── config                                   Project Configurations
 ├── models                                   Database Models
 ├── node_modules                             Dependency Directory
 ├── routes                                   API Endpoints 
