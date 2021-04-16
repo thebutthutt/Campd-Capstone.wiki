@@ -20,7 +20,7 @@ Campd-Capstone
 │       │   ├── ProjectsPage
 │       │   ├── SignupPage
 │       │   └── ViewProjectPage
-│       ├── reducers                         Reducer Functions
+│       ├── reducers                         
 │       └── utils                            Utility Functions
 ├── config                                   Project Configurations
 ├── models                                   Database Models
@@ -36,6 +36,7 @@ The root directory has 2 major parts: a client directory, and a server.js file. 
 ### Project Configurations
 
 ### Database Models
+#### welp 
 
 ### Dependency Directory
 
