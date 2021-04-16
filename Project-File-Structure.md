@@ -33,6 +33,16 @@ Campd-Capstone
 ## Project Root Directory
 
 The root directory has 2 major parts: a client directory, and a server.js file. The server.js file is the backbone of the local server that is run when the application starts. The client directory holds all the front-end UI with react and redux. 
+### Project Configurations
+
+### Database Models
+
+### Dependency Directory
+
+### API Endpoints 
+
+### LDAP/Login Validation
+
 
 ## Front-End Directory
 
