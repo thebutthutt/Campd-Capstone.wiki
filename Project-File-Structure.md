@@ -46,6 +46,7 @@ The root directory has 2 major parts: a client directory, and a server.js file. 
 
 
 ## Front-End Directory
+The client directory contains all the frontend files. This includes the server which serves the react components.
 
 ### Dependency Directory
 
