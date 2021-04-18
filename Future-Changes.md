@@ -1,5 +1,3 @@
-# Future Changes
-
 ***
 There are some features in this project that need to be changed or updated.  They will be listed here, and many areas of the code will have a comment with "TODO" next to a section that should be changed/implemented at a future point.
 
