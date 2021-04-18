@@ -7,12 +7,12 @@ This information can also be found in the App.js file within the client folder.
 ***
 ### `/` Landing Page
 ---
-`
+```
   Protected Endpoint:  No
   Authorization Level: None
   Component Rendered:  Landing
   Component File:      LandingPage/Landing
-`
+```
 ***
 ### `/login` Login Page
 ---
