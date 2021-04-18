@@ -5,15 +5,15 @@ All of the React Component file locations are located in the client/src/componen
 This information can also be found in the App.js file within the client folder.
 
 ***
-# `/` Landing Page
+### `/` Landing Page
 ---
-> Protected Endpoint:  No
-> Authorization Level: None
-> Component Rendered:  Landing
-> Component File:      LandingPage/Landing
+* Protected Endpoint:  No
+* Authorization Level: None
+* Component Rendered:  Landing
+* Component File:      LandingPage/Landing
 
 ***
-# `/login` Login Page
+### `/login` Login Page
 ---
 > Protected Endpoint:  No
 > Authorization Level: None
@@ -21,7 +21,7 @@ This information can also be found in the App.js file within the client folder.
 > Component File:      LoginPage/Login
 
 ***
-# `/viewprofileproject` View a single project from profile page
+### `/viewprofileproject` View a single project from profile page
 ---
 > Protected Endpoint:  Yes
 > Authorization Level: User
@@ -29,7 +29,7 @@ This information can also be found in the App.js file within the client folder.
 > Component File:      ProfilePage/ViewAProfileProjectContainer
 
 ***
-# `/editprofileproject` Edit a project from profile page
+### `/editprofileproject` Edit a project from profile page
 ---
 > Protected Endpoint:  Yes
 > Authorization Level: User
@@ -37,7 +37,7 @@ This information can also be found in the App.js file within the client folder.
 > Component File:      ProfilePage/EditAProfileProjectContainer
 
 ***
-# `/projects` View a filterable list of all projects
+### `/projects` View a filterable list of all projects
 ---
 > Protected Endpoint:  Yes
 > Authorization Level: User
@@ -47,7 +47,7 @@ This information can also be found in the App.js file within the client folder.
                        base component is found in ProjectsRedux.
 
 ***
-# `/addproject` Form to submit a new project
+### `/addproject` Form to submit a new project
 ---
 > Protected Endpoint:  Yes
 > Authorization Level: User
@@ -55,7 +55,7 @@ This information can also be found in the App.js file within the client folder.
 > Component File:      AddProjectPage/AddProject
 
 ***
-# `/viewproject` View a single project's information
+### `/viewproject` View a single project's information
 ---
 > Protected Endpoint:  Yes
 > Authorization Level: User
@@ -63,7 +63,7 @@ This information can also be found in the App.js file within the client folder.
 > Component File:      ViewProjectPage/ViewAProjectContainer
 
 ***
-# `/profile` Personal profile page that lists user's information and user's projects
+### `/profile` Personal profile page that lists user's information and user's projects
 ---
 > Protected Endpoint:  Yes
 > Authorization Level: User
@@ -71,11 +71,11 @@ This information can also be found in the App.js file within the client folder.
 > Component File:      ProfilePage/Profile
 
 ***
-# `/admin` Dashboard for admin users
+### `/admin` Dashboard for admin users
 ---
 
 ***
-# 404 Page
+### 404 Page
 ---
 > Protected Endpoint:  No
 > Authorization Level: None
