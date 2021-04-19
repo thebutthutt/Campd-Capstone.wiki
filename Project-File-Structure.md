@@ -22,28 +22,55 @@ Campd-Capstone
 │       │   └── ViewProjectPage
 │       ├── reducers                         
 │       └── utils                            Utility Functions
-├── config                                   Project Configurations
+├── config                                   Project Configurations (contains passport info)
 ├── models                                   Database Models
-├── node_modules                             Dependency Directory
-├── routes                                   API Endpoints 
-└── validation                               LDAP/Login Validation
+├── node_modules                             NOT INCLUDED in git repo, just the installation folder for npm
+├── routes                                   Top level router and auth handler 
+│   └── endpoints                            API Endpoint definitions
+└── validation                               Helper files for validating user input
 
 ```
 
 ## Project/Back-End Root Directory
 
 The root directory has 2 major parts: a client directory, and a server.js file. The server.js file is the backbone of the local server that is run when the application starts. The client directory holds all the front-end UI with react and redux. 
+
 ### Project Configurations
 
+> keys.js is unused
+
+Passport/LDAP authentication is explained in more detail [here]()
+
 ### Database Models
-#### welp 
 
-### Dependency Directory
+#### Projects
 
-### API Endpoints 
+Database model for storing projects. More information [here]()
 
-### LDAP/Login Validation
+#### Users
 
+Database model for storing user information. More information [here]()
+
+### Routes
+
+- **exportRoutes**
+  - Single API route for exporting database as a csv file.  
+  - More information [here]()
+- **importRoutes**
+  - Single API route for importing a csv to the projects database.  
+  - More information [here]()
+- **uploadRoutes**
+  - API routes for uploading files and images to projects.  
+  - More information [here]()
+- **projectRoutes**
+  - API routes for adding, modifying, and deleting projects. Contains the most logic.  
+  - More information [here]()
+- **userRoutes**
+  - API routes for logging in and modifying existing users.  
+  - More information [here]()
+- **imageRoutes**
+  - Single API route for retrieving a file from the backend server.  
+  - More information [here]()
 
 ## Front-End Directory
 The client directory contains all the frontend files which include the server that serves the react components. At the root of the client directory, there is a package.json and package-lock.json which hold all of the dependencies for the frontend portion of the project. There is also a default react app README which can either be updated with frontend information or removed in future projects. 
