@@ -1,3 +1,76 @@
+# GET requests
+
+#### `/projects/`
+
+Get all existing projects, sorted by creation date descending
+| Request Body | Response Body |
+| ------------- | ------------- |
+| `null` | JSON array of project documents (format specified in [projects]() database schema) |
+
+---
+
+#### `/projects/bystatus`
+
+**UNUSED**
+Filtering happens on the frontend. Feel free to delete
+
+---
+
+#### `/projects/bytags`
+
+**UNUSED**
+Filtering happens on the frontend. Feel free to delete
+
+---
+
+#### `/projects/owner/:euid`
+
+**UNUSED**
+Filtering happens on the frontend. Feel free to delete
+
+---
+
+#### `/projects/projects/:name`
+
+**UNSURE**
+Written by previous group, but we don't know if this API call is ever used?
+
+---
+
+#### `/projects/delete/:id`
+
+Delete one project from the database with a matching `_id`
+| Query Params | Response Body |
+| ------------- | ------------- |
+| `?id=<database ID>` | JSON object containing only the requested `_id` |
+
+# POST requests
+
+#### `/projects/add`
+
+Add a new project to the database
+
+| Request Body                                                                                                                                                                                                                                                                                                                                  | Response Body                              |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ |
+| Body document must match the [projects]() database schema. Not all fields are required. <br>Required fields:<br> <ul><li>name</li><li>owner</li><li>ownerID</li><li>contactInfo</li><li>statuses*</li><li>description</li></ul>*Exactly onew of the 5 mutually exclusive statuses (detailed in the [projects]() database schema) must be true | JSON object of the newly submitted project |
+
+---
+
+#### `/projects/edit`
+
+---
+
+#### `/projects/batchEdit`
+
+---
+
+#### `/projects/review`
+
+---
+
+#### `/projects/isOwner`
+
+
 # Get projects by owner EUID
 ## `/projects/owner/abc1234` GET
 Gets all projects owned by the specified EUID person. 
