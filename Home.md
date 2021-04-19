@@ -19,8 +19,7 @@ Lakshmi Vandana Nunna - <lakshmivandananunna@my.unt.edu>
 
 **Server Management:**
 
-Alejo Ponce (System Administrator) - <alejo.ponce@unt.edu>
-
+Alejo Ponce (System Administrator) - <alejo.ponce@unt.edu> <br>
 Jim Byford (Senior IT Support Manager) - <jim.byford@unt.edu>
 
 ## GitHub Repository Fork Structure
