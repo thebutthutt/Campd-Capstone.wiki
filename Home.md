@@ -35,7 +35,7 @@ Feel free to check out the other forks, but the most recent working development 
 
 ## UNT Server Configuration
 
-A production build of the most recent changes to this fork is hosted at the IP address shown above. This is **NOT** accessable outside of the UNT network, so first install and connect to the UNT VPN to access it. More information about connecting to and managing the remote server is detailed in the server management wiki page.
+A production build of the most recent changes to this fork is hosted at the IP address shown above. This is **NOT** accessable outside of the UNT network, so first install and connect to the UNT VPN to access it. More information about connecting to and managing the remote server is detailed in the [server management wiki page](https://github.com/banana-pudding/Campd-Capstone/wiki/UNT-Server-Management).
 
 ## Starting Local Development
 
