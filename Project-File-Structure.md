@@ -45,7 +45,7 @@ Passport/LDAP authentication is explained in more detail [here]()
 
 #### Projects
 
-Database model for storing projects. More information [here]()
+Database model for storing projects. More information [here](https://github.com/banana-pudding/Campd-Capstone/wiki/Project-Database-Schema)
 
 #### Users
 
