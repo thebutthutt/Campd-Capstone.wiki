@@ -19,3 +19,5 @@ There are some features in this project that need to be changed or updated.  The
 8. ViewListing is also ugly and needs its view updated like number 7 above.
 
 9. Not all the components are made with responsive web design.  They should all be updated to be responsive according to how the user is viewing the project (mobile, medium desktop, large desktop, etc.)
+
+10. The project is currently being run on a server without a domain name.  It is using the machines IP address, so the server administrator needs to be contacted to get a good domain name for the website.
