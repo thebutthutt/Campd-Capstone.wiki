@@ -82,10 +82,13 @@ The node_modelues directory is not included on the GitHub repository because the
 React is considered a single-page application. This means that the entire application is downloaded through the first request from the client to the webserver. Any interactions with the frontend after it has been downloaded is through run time, client-side javascript. index.html, the root HTML page where React containers are rendered and updated is found in the public directory. 
 
 ### React Directory
+The src directory contains all of the react components that are rendered and helper functions for the web application. 
 
 ### Helper Functions (no components)
+The actions directory contains the files for protecting routes, handling user sessions, and commonly used API calls. 
 
 ### React Components 
+The components directory contains all of the visual react components that are rendered by the web application. There is a folder for each unique page, containing all react components (.jsx) and their related styles sheets (.scss). 
 
 ### Reducer/Utility Functions
-
+Most of the files here are should most likely be moved into the actions directory because they are closely related. The files within this directory handle more authentication and searching functionality.
